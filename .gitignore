@@ -39,3 +39,8 @@ Thumbs.db
 *.mov
 *.avi
 
+
+# Environment files (keep only .env.example)
+.env
+.env.*
+!.env.example
